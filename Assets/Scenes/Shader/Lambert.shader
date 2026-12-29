@@ -18,7 +18,7 @@ Shader "Custom/Lambert"
         LOD 200
 
         CGPROGRAM
-        #pragma surface surf Test fullforwardshadows //noambient
+        #pragma surface surf Test fullforwardshadows noambient
         #pragma target 3.0
 
         sampler2D _MainTex;
@@ -50,7 +50,8 @@ Shader "Custom/Lambert"
             float rim = saturate(pow((1- dot(o.Normal, IN.viewDir)), _RimPow));
 
             //Final
-            o.Emission = ((c.a * 0.5) + rim * _RimCol.rgb) * c.r;
+            //o.Emission = ((c.a * 0.5) + rim * _RimCol.rgb) * c.r;
+            o.Emission = rim * _RimCol.rgb * c.r;
             o.Albedo = c.rgb;
             o.Alpha = c.a;
         }
