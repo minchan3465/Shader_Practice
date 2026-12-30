@@ -24,7 +24,7 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _BumpMap:
-        m_Texture: {fileID: 2800000, guid: 0be9e1de04507bf45bc6f3347f7fcb82, type: 3}
+        m_Texture: {fileID: 2800000, guid: a4c98e974884dd840be069e7ebd71b2e, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Cube:
@@ -37,11 +37,13 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _BumpPower: 0.2
+    - _BumpPower: 0.1
+    - _RimPow: 50
     - _TimeCount1: 0.005
     - _TimeCount2: 0.005
-    - _WaveHeight: 1
+    - _WaveHeight: 2
     - _WaveTime: 1
-    m_Colors: []
+    m_Colors:
+    - _RimCol: {r: 1, g: 1, b: 1, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
